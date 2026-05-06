@@ -1,0 +1,45 @@
+---
+name: Temporary/Internal Script Assistance
+description: Register for assistance with a temporary/internal script
+labels:
+  - short-term
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Thanks for taking the time to fill this form out!
+  - type: textarea
+    id: description
+    attributes:
+      label: What does your script do?
+      description: "Please provide details like: purpose, inputs/outputs, how
+        to run (*etc.*)"
+      placeholder: This script aims to call DMRs based on tunable kernel smoothing of the differential methylation signal...
+    validations:
+      required: true
+  - type: textarea
+    id: questions-actionable
+    attributes:
+      label: What questions and/or actionable items do you have?
+      description: We recommend you use the `- [ ]` syntax here to create a
+        checklist
+      value: |
+        - [ ] item 1
+        - [ ] item 2
+        - [ ] item 3
+  - type: textarea
+    id: progression
+    attributes:
+      label: Progression
+      description: You don't need to touch this just yet, post the issue first
+      value: |
+        This section lays out the steps we both need to take to complete this issue.
+
+        (Y) -> A task for you, (U) -> A task for us, (YU) -> A task for both parties.
+
+        - [ ] (Y) Upload the source code for the research software to this repository (this repo is private, only FGx members will see your code, please let us know if this is a problem)
+        - [ ] (YU) Triage until both parties understand the specifics of the actionable items
+        - [ ] (U) Create any potential sub-issues for actionable items
+        - [ ] (U) Complete all sub-issues and answer questions
+        - [ ] (Y) Close the ticket if satisfied
+

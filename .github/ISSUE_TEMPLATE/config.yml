@@ -1,0 +1,4 @@
+contact_links:
+  - name: Question
+    url: https://github.com/FGx-DCC/FGx-cluster-sharing/discussions/categories/q-a
+    about: If you instead just have a question about software, head over to this page instead of creating an issue

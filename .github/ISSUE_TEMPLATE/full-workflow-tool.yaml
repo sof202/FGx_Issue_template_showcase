@@ -1,0 +1,127 @@
+---
+name: Workflow/Tool Assistance
+description: Register for assistance with a codebase intended to become a
+  workflow or a standalone tool (CLI/GUI *etc.*)
+labels:
+  - long-term
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Thanks for taking the time to fill this form out!
+
+        Please note: It is strongly advised that you read the [pipeline document](https://github.com/FGx-DCC/FGx-cluster-sharing/blob/main/publishing_journey/README.md) before filling this out.
+  - type: textarea
+    id: description
+    attributes:
+      label: What is the intended purpose of this tool/workflow
+      description: "Please provide details like: purpose, inputs/outputs, how
+        to run (*etc.*)"
+      placeholder: This tool uses UCSC BED files to estimate cellular fractions
+        in heterogeneous bulk tissue data.
+    validations:
+      required: true
+  - type: textarea
+    id: extra
+    attributes:
+      label: Additional details
+      description: Are there any additional details we need to know before
+        delivering assistance?
+  - type: textarea
+    id: questions
+    attributes:
+      label: Questions
+      description: Are there any additional questions you want answered before
+        we start this ticket?
+  - type: textarea
+    id: progression
+    attributes:
+      label: Progression
+      description: You don't need to touch this just yet, post the issue first
+      value: |
+        This section lays out the steps we both need to take to complete this issue (get your codebase to a publishable state).
+
+        <details>
+          <summary>Repository Creation</summary>
+
+          - [ ] Create a new repository on the FGx-DCC GitHub organisation for this codebase
+          - [ ] Upload or push your code base to this repository (in some cases the above two steps can be completed via a transfer, please tell us if this is the case)
+          - [ ] Link this issue to said repository (for tracking purposes)
+
+        </details>
+        <details>
+          <summary>Functionality</summary>
+
+          - [ ] A member of the DCC was able to run the software start to end
+          - [ ] Verification that the software is functional and achieves its purpose (this will be mainly handled via issues in the repository created)
+
+        </details>
+        <details>
+          <summary>Documentation</summary>
+
+          - [ ] A comprehensive README has been created, following our [guidelines](https://github.com/FGx-DCC/FGx-cluster-sharing/blob/main/publishing_journey/Further_Guidelines-README.md)
+            - [ ] An set of external documentation has been created (if deemed necessary)
+          - [ ] A list of contributors has been added to CONTRIBUTORS.md
+
+        </details>
+        <details>
+          <summary>Licensing</summary>
+
+          - [ ] A license has been decided that complies with grant funding, insitution and software dependencies
+          - [ ] License texts have been added where necessary (license file, preambles)
+          - [ ] License texts for any dependencies (NOTICE.md for Apache 2.0) added
+
+        </details>
+        <details>
+          <summary>Dependencies</summary>
+
+          - [ ] A clear list of dependencies is provided in the repository (the specifics depend on the details of the software)
+          - [ ] A member of the DCC is able to replicate your environment
+          - [ ] An automated test (GitHub Action) can replicate your environment under multiple circumstances (*e.g.* OS), CI/CD
+
+        </details>
+        <details>
+          <summary>Testing</summary>
+
+          - [ ] Test data (fabricated or real) made available to test the software
+          - [ ] A test suite has been implemented
+          - [ ] A GitHub action (CI/CD) has been created to run said test suite automatically on code changes
+
+        </details>
+        <details>
+          <summary>Extra</summary>
+
+          - [ ] A GitHub action (CI/CD) has been created to automatically lint and format future code changes (future proofing)
+
+        </details>
+
+  - type: textarea
+    id: workflowhub
+    attributes:
+      label: WorkflowHub
+      description: You don't need to touch this just yet, post the issue first
+      value: |
+        Once the above are completed, the software can be published on WorkflowHub (if applicable). To publish workflows on WorkflowHub a set of information is required, some of this can be imported from the GitHub repository.
+
+        Note: All of this metadata can be easily edited after registration.
+
+        <details>
+          <summary>WorkflowHub Registration</summary>
+
+          - [ ] An initial version release is made on the repository
+          - [ ] The repository is registered to WorkflowHub for said version
+
+        </details>
+        <details>
+          <summary>WorkflowHub Additional Requirements</summary>
+
+          - [ ] Abstract/diagram -> An explanation of the workflow
+          - [ ] Collection -> The name applied to the group of scripts
+          - [ ] Teams -> Teams who were involved in creating the workflow (need a WorkflowHub account)
+          - [ ] Collaborators -> Individuals who have worked on the codebase (do not need a WorkflowHub account)
+          - [ ] License information -> Duplication of what is used in GitHub repository
+          - [ ] Sharing conditions -> Information on who can have access to the workflow (must comply with license)
+          - [ ] Publication -> Any related published articles/papers can be linked or added as a file
+
+        </details>
+
